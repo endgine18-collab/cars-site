@@ -1,0 +1,215 @@
+Сайт премиальных машин 
+Основа
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aureum Motors — Премиальные автомобили</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Aureum Motors</div>
+    <nav class="nav">
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О компании</a>
+      <a href="service.html">Сервис</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Искусство скорости. Совершенство дизайна.</h1>
+      <p>Эксклюзивные автомобили, созданные для избранных.</p>
+      <div class="buttons">
+        <a href="catalog.html" class="btn btn-primary">Посмотреть каталог</a>
+        <a href="contacts.html" class="btn btn-secondary">Записаться на тест‑драйв</a>
+      </div>
+    </div>
+    <div class="hero-slider">
+      <img src="images/car1.jpg" alt="Aureum Vesta S9">
+      <img src="images/car2.jpg" alt="Aureum Orion X">
+      <img src="images/car3.jpg" alt="Aureum Phoenix GT">
+    </div>
+  </section>
+
+  <section class="why-aureum">
+    <h2>Почему Aureum?</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🔒</div>
+        <h3>Эксклюзивность</h3>
+        <p>Каждый автомобиль — уникальный экземпляр.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎨</div>
+        <h3>Персонализация</h3>
+        <p>Настройка цвета, материалов и опций.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⏱️</div>
+        <h3>Сервис 24/7</h3>
+        <p>Поддержка и обслуживание по всему миру.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Aureum Motors. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+Стили
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+body {
+  color: #333;
+  line-height: 1.6;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: #000;
+  color: #fff;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/hero-bg.jpg');
+  background-size: cover;
+  color: #fff;
+}
+
+.hero-content {
+  max-width: 600px;
+  padding: 0 5%;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.buttons {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: #D4AF37; /* Золотой */
+  color: #000;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid #D4AF37;
+  color: #D4AF37;
+}
+
+.why-aureum {
+  padding: 5rem 5%;
+  text-align: center;
+}
+
+.why-aureum h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #f9f9f9;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card .icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+/* Адаптивность */
+[id705766|max-width: 768px] {
+  .hero {
+    height: auto;
+    padding: 3rem 0;
+  }
+
+  .hero-content {
+    text-align: center;
+    margin: 0 auto;
+  }
+  
+  .buttons {
+    justify-content: center;
+  }
+  
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+Каталог 
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Aureum Motors</title>
+  <link rel="stylesheet" href=
